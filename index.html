@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт для йога-студии</title>
+    <!-- Шрифт из Google Fonts - выбери под стиль темы -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/Logo.png" alt="Логотип" class="logo">
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <!-- Пункты меню из ТЗ -->
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Занятия</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="item1.html">Асаны</a></li>
+                            <li><a href="item2.html">Поза гусеницы</a></li>
+                            <li><a href="item3.html">Виньясы</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li><a href="#" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Йога-студия</h1>
+            <p>Сайт о искусстве йоги.</p>
+        </section>
+
+        <section class="cards-section">
+            <div class="cards">
+
+                <div class="card">
+                    <img src="images/Asana.png" alt="Описание 1">
+                    <div class="card-body">
+                        <h3>Асаны</h3>
+                        <p>Тип - Хатха-йога, фундаментальный уровень йоги для новичков.</p>
+                        <!-- Дополнительная строка из ТЗ (цена, дата, уровень) -->
+                        <p class="card-meta">Доп. информация</p>
+                        <a href="item1.html" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Caterpillar.png" alt="Описание 2">
+                    <div class="card-body">
+                        <h3>Поза гусеницы</h3>
+                        <p>Тип - Инь-йога, средний уровень для </p>
+                        <p class="card-meta">Доп. информация</p>
+                        <a href="item2.html" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/Vinysas.png" alt="Описание 3">
+                    <div class="card-body">
+                        <h3>Виньясы</h3>
+                        <p>Тип - Аштанга-виньяса-йога, глубокий уровень для профессионалов</p>
+                        <p class="card-meta">Доп. информация</p>
+                        <a href="item3.html" class="card-btn">Подробнее</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- <div class="footer-content">
+            Колонки по ТЗ: адрес, часы, соцсети и т.д.
+            <div class="footer-col">
+                <h3>Раздел 1</h3>
+                <p>Содержимое по ТЗ.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Раздел 2</h3>
+                <p>Содержимое по ТЗ.</p>
+            </div>
+        </div> -->
+        <div class="footer-bottom">
+            <small>&copy; 2026. Все права защищены.</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
